@@ -9,4 +9,4 @@ npm install
 npm start   # http://localhost:3000
 ```
 
-Dominio: https://human.space
+Dominio: https://humanwise.space
