@@ -25,7 +25,7 @@
   });
 
   // Diplomados abiertos, tal como los carga la administración en el sistema.
-  // Si no hay ninguno o el sistema no responde, se quedan las tarjetas de index.html.
+  // Si no hay ninguno o el sistema no responde, se queda el aviso de index.html.
   var API = 'https://agenda.humanwise.space/api/academia/diplomados/';
   var caja = document.getElementById('diplomados');
 
