@@ -9,4 +9,6 @@ npm install
 npm start   # http://localhost:3000
 ```
 
+Los diplomados de la sección Academia salen de `https://agenda.humanwise.space/api/academia/diplomados/`: la administración los carga en Academia, dentro del sistema. Las tarjetas de `index.html` solo se ven si no hay ninguno publicado.
+
 Dominio: https://humanwise.space
